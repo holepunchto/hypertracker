@@ -22,7 +22,7 @@
     "b4a": "^1.6.7",
     "compact-encoding": "^3.0.0",
     "hypercore-crypto": "^3.6.0",
-    "hyperdb": "^6.6.3",
+    "hyperdb": "^7.0.0",
     "hyperdht": "^6.20.5",
     "hyperschema": "^1.12.1",
     "protomux": "^3.10.1",
